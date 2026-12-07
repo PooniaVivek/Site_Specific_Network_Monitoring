@@ -1,0 +1,36 @@
+
+# API credentials
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw datasets
+Data/Raw/*.csv
+
+# Generated model outputs
+Data/Processed/*predictions.csv
+Data/Processed/*evaluation.csv
+Data/Processed/*summary.json
+
+# OS files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large datasets
+Data/Processed/cleaned_measurements.csv
+Data/Processed/*predictions.csv
+
+# Raw downloaded measurements
+Data/Raw/*.csv

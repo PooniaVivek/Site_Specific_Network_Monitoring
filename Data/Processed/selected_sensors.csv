@@ -1,0 +1,264 @@
+location_id,location_name,sensor_id,sensor_name,parameter,units,display_name,first_reading,last_reading
+17,"R K Puram, Delhi - DPCC",12234783,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234785,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234787,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234784,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234786,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:30:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234782,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234790,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234788,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",12234789,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",14340715,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",14340714,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",14340713,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+17,"R K Puram, Delhi - DPCC",399,pm10 µg/m³,pm10,µg/m³,PM10,2016-02-05T14:55:00Z,2018-02-21T21:15:00Z
+17,"R K Puram, Delhi - DPCC",35,pm25 µg/m³,pm25,µg/m³,PM2.5,2016-02-05T14:55:00Z,2018-02-21T21:15:00Z
+17,"R K Puram, Delhi - DPCC",394,o3 µg/m³,o3,µg/m³,O₃ mass,2016-02-05T14:55:00Z,2018-01-24T09:30:00Z
+17,"R K Puram, Delhi - DPCC",36,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-02-05T14:55:00Z,2018-02-21T20:45:00Z
+17,"R K Puram, Delhi - DPCC",392,co µg/m³,co,µg/m³,CO mass,2016-02-05T14:55:00Z,2018-02-21T20:45:00Z
+17,"R K Puram, Delhi - DPCC",393,so2 µg/m³,so2,µg/m³,SO₂ mass,2016-02-05T14:55:00Z,2018-02-21T21:15:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234792,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234798,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234796,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234794,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:30:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234797,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234793,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234791,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234795,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",12234799,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",14340717,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",14340716,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",14340718,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",395,pm10 µg/m³,pm10,µg/m³,PM10,2016-02-05T14:55:00Z,2018-02-21T21:15:00Z
+50,"Punjabi Bagh, Delhi - DPCC",71,o3 µg/m³,o3,µg/m³,O₃ mass,2016-02-05T15:00:00Z,2018-01-24T09:30:00Z
+50,"Punjabi Bagh, Delhi - DPCC",397,so2 µg/m³,so2,µg/m³,SO₂ mass,2016-02-05T15:00:00Z,2018-02-21T21:15:00Z
+50,"Punjabi Bagh, Delhi - DPCC",400,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-02-05T15:00:00Z,2018-02-21T20:45:00Z
+50,"Punjabi Bagh, Delhi - DPCC",398,co µg/m³,co,µg/m³,CO mass,2016-02-05T15:00:00Z,2018-02-21T21:15:00Z
+50,"Punjabi Bagh, Delhi - DPCC",396,pm25 µg/m³,pm25,µg/m³,PM2.5,2016-02-05T14:55:00Z,2018-02-21T21:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",380,o3 µg/m³,o3,µg/m³,O₃ mass,2016-02-05T14:15:00Z,2018-01-23T04:30:00Z
+235,"Anand Vihar, New Delhi - DPCC",383,so2 µg/m³,so2,µg/m³,SO₂ mass,2016-02-05T14:15:00Z,2018-02-21T21:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",382,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-02-05T14:15:00Z,2018-02-21T21:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",381,pm10 µg/m³,pm10,µg/m³,PM10,2016-02-05T14:15:00Z,2018-02-21T21:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",385,co µg/m³,co,µg/m³,CO mass,2016-02-05T14:15:00Z,2016-03-21T14:45:00Z
+235,"Anand Vihar, New Delhi - DPCC",384,pm25 µg/m³,pm25,µg/m³,PM2.5,2016-02-05T14:15:00Z,2018-02-21T21:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235608,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T22:30:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235606,no ppb,no,ppb,NO,2025-02-18T22:30:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235613,temperature c,temperature,c,Temperature (C),2025-02-18T22:30:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235611,relativehumidity %,relativehumidity,%,RH,2025-02-18T22:30:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235605,co ppb,co,ppb,CO,2025-02-18T22:15:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235612,so2 ppb,so2,ppb,SO₂,2025-02-18T22:30:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235607,no2 ppb,no2,ppb,NO₂,2025-02-18T22:30:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235609,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T22:15:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",12235610,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T22:15:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",14340866,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",14340864,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-15T04:15:00Z
+235,"Anand Vihar, New Delhi - DPCC",14340865,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258983,co ppb,co,ppb,CO,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258990,so2 ppb,so2,ppb,SO₂,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258985,no2 ppb,no2,ppb,NO₂,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258988,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258984,no ppb,no,ppb,NO,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14341790,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T20:15:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258986,o3 µg/m³,o3,µg/m³,O₃ mass,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14341789,nox ppb,nox,ppb,NOX,2025-10-10T20:15:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258987,pm10 µg/m³,pm10,µg/m³,PM10,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14341791,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T20:15:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258991,temperature c,temperature,c,Temperature (C),2025-10-01T06:45:00Z,2026-06-23T04:00:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",14258989,relativehumidity %,relativehumidity,%,RH,2025-10-01T06:45:00Z,2026-11-15T04:15:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",5405,so2 µg/m³,so2,µg/m³,SO₂ mass,2016-03-25T19:00:00Z,2022-10-31T02:00:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",5409,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-03-25T08:00:00Z,2022-10-31T02:00:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",1166,pm25 µg/m³,pm25,µg/m³,PM2.5,2016-03-25T08:00:00Z,2022-10-31T02:00:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",5396,co µg/m³,co,µg/m³,CO mass,2016-03-25T08:00:00Z,2022-10-31T02:00:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",506,pm10 µg/m³,pm10,µg/m³,PM10,2016-04-10T18:30:00Z,2016-04-12T09:30:00Z
+301,"Vikas Sadan, Gurugram - HSPCB",5407,o3 µg/m³,o3,µg/m³,O₃ mass,2016-03-25T08:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",712,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-03-21T19:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",711,o3 µg/m³,o3,µg/m³,O₃ mass,2016-03-21T19:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",710,co µg/m³,co,µg/m³,CO mass,2016-03-21T19:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",715,pm10 µg/m³,pm10,µg/m³,PM10,2016-03-21T19:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",714,pm25 µg/m³,pm25,µg/m³,PM2.5,2016-03-21T19:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",713,so2 µg/m³,so2,µg/m³,SO₂ mass,2016-03-21T19:00:00Z,2022-10-31T02:00:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235585,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235581,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235579,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235584,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235578,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T03:45:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235580,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235586,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235583,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",12235582,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",14340862,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",14340861,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+407,"Zoo Park, Hyderabad - TSPCB",14340863,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235659,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235660,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235657,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235661,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235663,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235662,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235664,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235665,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",12235658,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",14340873,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",14340875,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",14340874,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+860,"Sanjay Palace, Agra - UPPCB",1546,co µg/m³,co,µg/m³,CO mass,2016-03-22T01:00:00Z,2022-10-31T02:00:00Z
+860,"Sanjay Palace, Agra - UPPCB",15024,no2 µg/m³,no2,µg/m³,NO₂ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+860,"Sanjay Palace, Agra - UPPCB",14322,so2 µg/m³,so2,µg/m³,SO₂ mass,2017-06-19T20:00:00Z,2022-10-31T02:00:00Z
+860,"Sanjay Palace, Agra - UPPCB",1544,o3 µg/m³,o3,µg/m³,O₃ mass,2016-03-22T01:00:00Z,2022-10-31T02:00:00Z
+860,"Sanjay Palace, Agra - UPPCB",1342956,pm10 µg/m³,pm10,µg/m³,PM10,2021-08-25T17:00:00Z,2022-10-31T02:00:00Z
+860,"Sanjay Palace, Agra - UPPCB",1545,pm25 µg/m³,pm25,µg/m³,PM2.5,2016-03-22T01:00:00Z,2022-10-31T02:00:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235572,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235576,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235577,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-06-23T11:15:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235571,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235575,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235569,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235570,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235573,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",12235574,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",14341865,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",14341864,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",14341863,nox ppb,nox,ppb,NOX,2025-10-10T20:15:00Z,2026-11-15T04:30:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",4712,co µg/m³,co,µg/m³,CO mass,2016-03-30T10:00:00Z,2022-10-31T02:00:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",36695,o3 µg/m³,o3,µg/m³,O₃ mass,2020-07-23T09:00:00Z,2022-10-31T02:00:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",14237,pm25 µg/m³,pm25,µg/m³,PM2.5,2017-02-18T22:00:00Z,2022-10-31T02:00:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",5231,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-03-21T10:00:00Z,2022-10-31T02:00:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",14238,so2 µg/m³,so2,µg/m³,SO₂ mass,2017-06-19T20:00:00Z,2022-10-31T02:00:00Z
+2456,"Talkatora District Industries Center, Lucknow - CPCB",36696,pm10 µg/m³,pm10,µg/m³,PM10,2020-07-23T09:00:00Z,2022-10-31T02:00:00Z
+2586,"Manali, Chennai - CPCB",12235655,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-14T06:45:00Z
+2586,"Manali, Chennai - CPCB",12235648,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+2586,"Manali, Chennai - CPCB",12235653,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-14T06:45:00Z
+2586,"Manali, Chennai - CPCB",12235656,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-08-13T14:45:00Z
+2586,"Manali, Chennai - CPCB",12235654,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+2586,"Manali, Chennai - CPCB",12235652,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-14T06:45:00Z
+2586,"Manali, Chennai - CPCB",12235650,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-14T06:45:00Z
+2586,"Manali, Chennai - CPCB",12235651,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+2586,"Manali, Chennai - CPCB",12235649,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-14T06:45:00Z
+2586,"Manali, Chennai - CPCB",14340871,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:00:00Z
+2586,"Manali, Chennai - CPCB",14340872,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:00:00Z
+2586,"Manali, Chennai - CPCB",14340870,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-14T06:45:00Z
+2586,"Manali, Chennai - CPCB",14311,so2 µg/m³,so2,µg/m³,SO₂ mass,2017-06-19T20:00:00Z,2022-10-16T15:00:00Z
+2586,"Manali, Chennai - CPCB",5340,no2 µg/m³,no2,µg/m³,NO₂ mass,2016-03-21T10:00:00Z,2022-10-16T15:00:00Z
+2586,"Manali, Chennai - CPCB",1305375,o3 µg/m³,o3,µg/m³,O₃ mass,2021-05-05T03:00:00Z,2022-10-16T15:00:00Z
+2586,"Manali, Chennai - CPCB",5339,co µg/m³,co,µg/m³,CO mass,2016-03-21T10:00:00Z,2022-10-16T15:00:00Z
+2586,"Manali, Chennai - CPCB",14319,pm25 µg/m³,pm25,µg/m³,PM2.5,2017-02-18T22:00:00Z,2022-10-16T15:00:00Z
+2586,"Manali, Chennai - CPCB",1305374,pm10 µg/m³,pm10,µg/m³,PM10,2021-05-05T03:00:00Z,2022-10-16T15:00:00Z
+5408,"Secretariat, Amaravati - APPCB",12234944,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234950,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234945,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234943,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234951,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234949,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234948,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234946,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",12234947,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",14340732,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",14340731,nox ppb,nox,ppb,NOX,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+5408,"Secretariat, Amaravati - APPCB",14340733,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T18:15:00Z,2026-11-15T04:30:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234901,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2025-05-04T11:45:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234903,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2025-05-05T05:15:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234905,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2025-05-04T11:45:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234898,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2025-05-04T11:45:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234899,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2025-05-05T06:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234904,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2025-05-05T06:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234900,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2025-05-05T06:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234906,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2025-05-05T06:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",12234902,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2025-05-05T05:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14341757,nox ppb,nox,ppb,NOX,,
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14341759,wind_speed m/s,wind_speed,m/s,Wind speed,,
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14341758,wind_direction deg,wind_direction,deg,Wind direction,,
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14330,pm10 µg/m³,pm10,µg/m³,PM10,2017-11-20T06:00:00Z,2018-02-22T04:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14328,o3 µg/m³,o3,µg/m³,O₃ mass,2017-11-20T06:00:00Z,2018-02-22T04:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14326,co µg/m³,co,µg/m³,CO mass,2017-11-20T06:00:00Z,2018-02-22T04:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14329,so2 µg/m³,so2,µg/m³,SO₂ mass,2017-11-20T06:00:00Z,2018-02-22T04:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14327,no2 µg/m³,no2,µg/m³,NO₂ mass,2017-11-20T06:00:00Z,2018-02-22T04:00:00Z
+5443,"Mahakaleshwar Temple, Ujjain - MPPCB",14331,pm25 µg/m³,pm25,µg/m³,PM2.5,2017-11-20T06:00:00Z,2018-02-22T04:00:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235149,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235150,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235148,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235153,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235151,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235152,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235146,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-13T03:45:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235154,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-08-06T11:15:00Z
+5542,"Civil Line, Jalandhar - PPCB",12235147,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",14341782,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",14341781,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T20:15:00Z,2026-11-13T03:30:00Z
+5542,"Civil Line, Jalandhar - PPCB",14341780,nox ppb,nox,ppb,NOX,2025-10-10T20:15:00Z,2026-11-13T03:45:00Z
+5542,"Civil Line, Jalandhar - PPCB",15150,o3 µg/m³,o3,µg/m³,O₃ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5542,"Civil Line, Jalandhar - PPCB",14623,so2 µg/m³,so2,µg/m³,SO₂ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5542,"Civil Line, Jalandhar - PPCB",15192,pm25 µg/m³,pm25,µg/m³,PM2.5,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5542,"Civil Line, Jalandhar - PPCB",15124,co µg/m³,co,µg/m³,CO mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5542,"Civil Line, Jalandhar - PPCB",15187,pm10 µg/m³,pm10,µg/m³,PM10,2018-03-09T04:00:00Z,2022-10-31T02:00:00Z
+5542,"Civil Line, Jalandhar - PPCB",15133,no2 µg/m³,no2,µg/m³,NO₂ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5544,"Model Town, Patiala - PPCB",12235141,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",12235144,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T03:30:00Z
+5544,"Model Town, Patiala - PPCB",12235145,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-06-23T11:15:00Z
+5544,"Model Town, Patiala - PPCB",12235142,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",12235140,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",12235143,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",12235139,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",12235137,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",12235138,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",14341779,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",14341777,nox ppb,nox,ppb,NOX,2025-10-10T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",14341778,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T20:15:00Z,2026-11-15T04:15:00Z
+5544,"Model Town, Patiala - PPCB",14874,co µg/m³,co,µg/m³,CO mass,2018-03-09T05:30:00Z,2022-10-31T01:45:00Z
+5544,"Model Town, Patiala - PPCB",15243,pm25 µg/m³,pm25,µg/m³,PM2.5,2018-03-09T05:30:00Z,2022-10-31T01:45:00Z
+5544,"Model Town, Patiala - PPCB",14852,no2 µg/m³,no2,µg/m³,NO₂ mass,2018-03-09T05:30:00Z,2022-10-31T01:45:00Z
+5544,"Model Town, Patiala - PPCB",14629,so2 µg/m³,so2,µg/m³,SO₂ mass,2018-03-09T05:30:00Z,2022-10-31T01:45:00Z
+5544,"Model Town, Patiala - PPCB",15260,pm10 µg/m³,pm10,µg/m³,PM10,2018-03-09T05:30:00Z,2022-10-31T01:45:00Z
+5544,"Model Town, Patiala - PPCB",14848,o3 µg/m³,o3,µg/m³,O₃ mass,2018-03-09T05:30:00Z,2022-10-31T01:45:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242969,co ppb,co,ppb,CO,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242970,no ppb,no,ppb,NO,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242972,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242973,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242976,so2 ppb,so2,ppb,SO₂,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242977,temperature c,temperature,c,Temperature (C),2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,15732840,wind_direction deg,wind_direction,deg,Wind direction,2026-03-20T10:00:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,15732841,wind_speed m/s,wind_speed,m/s,Wind speed,2026-03-20T10:00:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242975,relativehumidity %,relativehumidity,%,RH,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242971,no2 ppb,no2,ppb,NO₂,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,12242974,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-19T06:45:00Z,2026-11-15T04:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,22695,pm25 µg/m³,pm25,µg/m³,PM2.5,2019-04-27T09:00:00Z,2021-03-12T12:00:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,14780,co µg/m³,co,µg/m³,CO mass,2018-03-09T05:30:00Z,2022-10-16T07:45:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,14782,o3 µg/m³,o3,µg/m³,O₃ mass,2018-03-09T05:30:00Z,2022-10-15T12:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,14633,no2 µg/m³,no2,µg/m³,NO₂ mass,2018-03-09T05:30:00Z,2022-10-15T12:30:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,14643,pm10 µg/m³,pm10,µg/m³,PM10,2018-03-09T05:30:00Z,2022-10-16T07:45:00Z
+5546,Tata Stadium - Jorapokhar - JSPCB,14632,so2 µg/m³,so2,µg/m³,SO₂ mass,2018-03-09T05:30:00Z,2022-10-15T12:30:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235359,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235356,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-08-06T17:45:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235363,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235364,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-08-06T11:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235360,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235361,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235357,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235358,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",12235362,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14341818,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-12T15:00:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14341817,wind_direction deg,wind_direction,deg,Wind direction,2025-10-12T15:00:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14341816,nox ppb,nox,ppb,NOX,2025-10-12T15:00:00Z,2026-11-15T04:15:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14639,no2 µg/m³,no2,µg/m³,NO₂ mass,2018-03-09T06:00:00Z,2022-10-16T16:00:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14635,pm25 µg/m³,pm25,µg/m³,PM2.5,2018-03-09T06:00:00Z,2022-10-16T16:00:00Z
+5548,"BTM Layout, Bengaluru - CPCB",1305377,pm10 µg/m³,pm10,µg/m³,PM10,2021-05-10T08:00:00Z,2022-10-16T16:00:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14642,so2 µg/m³,so2,µg/m³,SO₂ mass,2018-03-09T06:00:00Z,2022-10-16T16:00:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14657,co µg/m³,co,µg/m³,CO mass,2018-03-09T06:00:00Z,2022-10-16T16:00:00Z
+5548,"BTM Layout, Bengaluru - CPCB",14658,o3 µg/m³,o3,µg/m³,O₃ mass,2018-03-09T06:00:00Z,2022-10-16T16:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235438,co ppb,co,ppb,CO,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235443,pm25 µg/m³,pm25,µg/m³,PM2.5,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235444,relativehumidity %,relativehumidity,%,RH,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235439,no ppb,no,ppb,NO,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235445,so2 ppb,so2,ppb,SO₂,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235446,temperature c,temperature,c,Temperature (C),2025-02-18T20:15:00Z,2026-08-23T12:15:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235442,pm10 µg/m³,pm10,µg/m³,PM10,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235441,o3 µg/m³,o3,µg/m³,O₃ mass,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",12235440,no2 ppb,no2,ppb,NO₂,2025-02-18T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",14341836,wind_speed m/s,wind_speed,m/s,Wind speed,2025-10-10T20:15:00Z,2026-11-13T00:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",14341834,nox ppb,nox,ppb,NOX,2025-10-10T20:15:00Z,2026-11-15T04:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",14341835,wind_direction deg,wind_direction,deg,Wind direction,2025-10-10T20:15:00Z,2026-11-13T00:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",15062,co µg/m³,co,µg/m³,CO mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",15108,so2 µg/m³,so2,µg/m³,SO₂ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",14659,o3 µg/m³,o3,µg/m³,O₃ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",15088,pm25 µg/m³,pm25,µg/m³,PM2.5,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",15083,pm10 µg/m³,pm10,µg/m³,PM10,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
+5551,"Golden Temple, Amritsar - PPCB",15067,no2 µg/m³,no2,µg/m³,NO₂ mass,2018-03-09T06:00:00Z,2022-10-31T02:00:00Z
