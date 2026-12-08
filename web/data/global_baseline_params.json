@@ -1,0 +1,74 @@
+{
+  "co": {
+    "global_mean": 0.9899221020110259,
+    "global_std": 0.8364503470468226,
+    "global_threshold": 2.55,
+    "quantile": 0.95
+  },
+  "no": {
+    "global_mean": 15.536079567246858,
+    "global_std": 30.879482741439823,
+    "global_threshold": 53.0,
+    "quantile": 0.95
+  },
+  "no2": {
+    "global_mean": 23.101198661592043,
+    "global_std": 21.632381688280166,
+    "global_threshold": 65.5,
+    "quantile": 0.95
+  },
+  "nox": {
+    "global_mean": 0.029182654454715674,
+    "global_std": 0.03545804002455586,
+    "global_threshold": 0.07863999999999942,
+    "quantile": 0.95
+  },
+  "o3": {
+    "global_mean": 28.08241988403676,
+    "global_std": 22.370250967873368,
+    "global_threshold": 69.8,
+    "quantile": 0.95
+  },
+  "pm10": {
+    "global_mean": 142.35054457073213,
+    "global_std": 112.6285662663969,
+    "global_threshold": 373.0,
+    "quantile": 0.95
+  },
+  "pm25": {
+    "global_mean": 68.07138887030001,
+    "global_std": 69.95489116960177,
+    "global_threshold": 205.0,
+    "quantile": 0.95
+  },
+  "relativehumidity": {
+    "global_mean": 61.91379748514087,
+    "global_std": 21.59194308197276,
+    "global_threshold": 95.7,
+    "quantile": 0.95
+  },
+  "so2": {
+    "global_mean": 13.724789690736294,
+    "global_std": 16.693244142736848,
+    "global_threshold": 34.0,
+    "quantile": 0.95
+  },
+  "temperature": {
+    "global_mean": 24.296747053957162,
+    "global_std": 8.063709830293806,
+    "global_threshold": 37.4,
+    "quantile": 0.95
+  },
+  "wind_direction": {
+    "global_mean": 179.2538982152135,
+    "global_std": 106.25950549207128,
+    "global_threshold": 354.0,
+    "quantile": 0.95
+  },
+  "wind_speed": {
+    "global_mean": 0.9301633714216253,
+    "global_std": 0.8860118221772468,
+    "global_threshold": 2.3,
+    "quantile": 0.95
+  }
+}
