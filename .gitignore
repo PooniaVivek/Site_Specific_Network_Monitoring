@@ -34,3 +34,10 @@ Data/Processed/*predictions.csv
 
 # Raw downloaded measurements
 Data/Raw/*.csv
+
+# Next.js / Vercel
+node_modules/
+.next/
+out/
+.vercel/
+next-env.d.ts
